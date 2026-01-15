@@ -90,7 +90,7 @@ If you use this code, please cite:
   title={GRN: Geometric Resonance Network for Hallucination Detection},
   author={Your Name},
   year={2025},
-  url={https://github.com/yourusername/grn-hallucination-detector}
+  url={https://github.com/Freeky7819/Contrastive_Grounding}
 }
 ```
 
