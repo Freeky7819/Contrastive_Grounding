@@ -86,10 +86,10 @@ All methods pass validation tests:
 If you use this code, please cite:
 
 ```bibtex
-@misc{grn-hallucination-detector,
-  title={GRN: Geometric Resonance Network for Hallucination Detection},
-  author={Your Name},
-  year={2025},
+@misc{Contrastive Grounding - Hallucination Detection,
+  title={Contrastive Grounding - Hallucination Detection},
+  author={Damjan Žakelj},
+  year={2026},
   url={https://github.com/Freeky7819/Contrastive_Grounding}
 }
 ```
